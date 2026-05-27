@@ -1,0 +1,12 @@
+X86 Latency and Throughput counter for instruction 
+
+Modern CPUs are beasts with comples calculations and do alot of out of order execution and speculative execution 
+
+We are trying to test for how many cycles induvidual instructions take to run 
+i.e 
+x86 
+r64 : a 64 bit register 
+add r64 , r64
+Throughput : 0.5 
+Latency : 1 
+This will mean the cpu can execute about 2 add instruction per clockcyle and the results are ready within 1 clock cyle 
